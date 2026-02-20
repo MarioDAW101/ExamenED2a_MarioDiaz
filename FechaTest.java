@@ -15,21 +15,21 @@ class FechaTest {
 	
 	@Test
 	void CP2() {
-		boolean esperado = Fecha.validarFecha(1, 0, 0);
+		boolean esperado = Fecha.validarFecha(0, 0, 1);
 		boolean resultado = false;
 		assertEquals(esperado,resultado);
 	}
 
 	@Test
 	void CP3() {
-		boolean esperado = Fecha.validarFecha(1, 1, 0);
+		boolean esperado = Fecha.validarFecha(0, 1, 1);
 		boolean resultado = false;
 		assertEquals(esperado,resultado);
 	}
 	
 	@Test
 	void CP4() {
-		boolean esperado = Fecha.validarFecha(32, 1, 1);
+		boolean esperado = Fecha.validarFecha(1, 1, 32);
 		boolean resultado = false;
 		assertEquals(esperado,resultado);
 	}
